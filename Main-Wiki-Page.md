@@ -1,6 +1,6 @@
 ## Welcome to the Artillery Ammo Mod wiki!
 
-`Текущая версия`: `1.0`
+`Текущая версия`: `1.1`
 
 ***
 
