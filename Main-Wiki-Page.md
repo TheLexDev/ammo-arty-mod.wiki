@@ -20,6 +20,6 @@
 
 "82mm" - значение для 82-мм ящиков 
 
-> Пример: `[this, 5] call arty_ammo_fnc_addToCargo;`
+> Пример: `[this, 5, "120mm"] call arty_ammo_fnc_addToCargo;`
 
 ***
